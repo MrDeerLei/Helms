@@ -4,11 +4,14 @@
 
 ## 1. 验收结论
 
-截至 2026-06-17，Helms 0.1 已进入收口状态：
+截至 2026-06-26，Helms 0.1 已进入可固化状态：
 
 - 品牌入口已接入 Helms title、favicon、logo 和登录页品牌。
 - 中文术语/i18n 覆盖已接入 Clawith 前端入口。
 - 本地视觉验收已覆盖核心演示路径，并通过用户浏览器复查。
+- Helms Logo 已切换为自有几何 SVG 资产，登录页左上角使用黑色 mark + HELMS 字标。
+- Favicon 已切换为蓝底白色 mark，并通过 `?v=20260622` 版本参数规避浏览器标签缓存。
+- 真实部署包已可生成，并已在本地 `3008` 前端容器验证 title、logo 和 favicon 静态资源更新。
 - `vendor/clawith` 保持上游 submodule，不直接承载 Helms 业务修改。
 - `.work/` 为可删除、可重建的临时工作目录，不进入 Git 交付状态。
 
@@ -63,7 +66,7 @@ git status --short -- .work
 
 ## 4. 本轮复测结果
 
-2026-06-17 收口复测结果：
+2026-06-26 收口复测结果：
 
 | 检查项 | 命令 | 结果 |
 |---|---|---|
@@ -72,7 +75,10 @@ git status --short -- .work
 | 应用 patches | `bash scripts/apply-helms-patches.sh` | 通过 |
 | 冒烟测试 | `bash scripts/smoke-test-helms.sh` | 通过 |
 | 前端构建 | `bash scripts/build-helms.sh` | 通过 |
+| 部署包生成 | `bash scripts/create-helms-deploy-package.sh` | 通过 |
 | 视觉脚本 dry-run | `HELMS_VISUAL_DRY_RUN=1 bash scripts/start-helms-visual-check.sh` | 通过 |
+| 本地真实部署 | `docker compose build frontend && docker compose up -d frontend` | 通过，`3008` 前端容器返回新版静态资源 |
+| 版本化 favicon | `curl http://127.0.0.1:3008/login` | 通过，包含 `/helms/favicon.svg?v=20260622` |
 | submodule 干净度 | `git -C vendor/clawith status --short` | 通过，输出为空 |
 | `.work/` Git 状态 | `git status --short -- .work` | 通过，输出为空 |
 | 开源声明 | `find vendor/clawith -maxdepth 2 ...` | 通过，存在 `vendor/clawith/LICENSE` |
@@ -94,7 +100,8 @@ Helms 0.1 允许保留以下内容：
 - 低频高级页面、开发者配置项、技术生态名称中的英文。
 - Clawith、OpenClaw、AgentBay、ClawHub 等技术或开源生态名称。
 - LICENSE、NOTICE、README 或第三方 attribution 中的 Clawith 来源声明。
-- `favicon.ico` 继续使用 placeholder 说明，正式 ico 可在品牌资产确认后生成。
+- `favicon.ico` 继续使用说明文件保留生成指引；当前浏览器入口使用已确认的 `favicon.svg`。
+- Logo 资产为手工复刻 SVG，后续若取得正式设计源文件，可无损替换 overlay 下同名资产。
 
 ## 7. 不属于 Helms 0.1
 

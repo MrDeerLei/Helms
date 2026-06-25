@@ -1,13 +1,36 @@
-<svg width="220" height="56" viewBox="0 0 220 56" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Helms</title>
-  <desc id="desc">Helms AI digital employee workbench logo</desc>
-  <rect width="220" height="56" rx="8" fill="#0F172A"/>
-  <path d="M27 38V18h5v7.5h12V18h5v20h-5v-8H32v8h-5Z" fill="#F8FAFC"/>
-  <path d="M60 38V18h31v4.5H65v3.5h20v4H65v3.5h26V38H60Z" fill="#F8FAFC"/>
-  <path d="M101 38V18h5v15.5h24V38h-29Z" fill="#F8FAFC"/>
-  <path d="M139 38V18h7l10 12.5L166 18h7v20h-5V25.5L158 38h-4l-10-12.5V38h-5Z" fill="#F8FAFC"/>
-  <path d="M183 38v-4.5h25c2 0 3-0.8 3-2s-1-2-3-2h-17c-5 0-8-2.1-8-5.8 0-3.6 3-5.7 8-5.7h23v4.5h-23c-2 0-3 0.7-3 1.8 0 1.2 1 1.7 3 1.7h17c5.2 0 8 2.3 8 6 0 3.8-2.8 6-8 6h-25Z" fill="#F8FAFC"/>
-  <path d="M18 16l5 5-5 5-5-5 5-5Z" fill="#38BDF8"/>
-  <path d="M18 30l5 5-5 5-5-5 5-5Z" fill="#22C55E"/>
-</svg>
+<svg width="390" height="96" viewBox="0 0 390 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Helms AI数字员工工作台</title>
+  <desc id="desc">Helms horizontal logo with connected H mark and wordmark</desc>
+  <g aria-hidden="true">
+    <line x1="38" y1="34" x2="21" y2="17" stroke="#0F172A" stroke-width="7" stroke-linecap="round"/>
+    <line x1="58" y1="34" x2="75" y2="17" stroke="#0F172A" stroke-width="7" stroke-linecap="round"/>
+    <line x1="38" y1="62" x2="21" y2="79" stroke="#0F172A" stroke-width="7" stroke-linecap="round"/>
+    <line x1="58" y1="62" x2="75" y2="79" stroke="#0F172A" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="48" cy="48" r="23" fill="#F8FAFC" stroke="#0F172A" stroke-width="6"/>
+    <circle cx="18" cy="14" r="10" fill="#0F172A"/>
+    <circle cx="78" cy="14" r="10" fill="#0F172A"/>
+    <circle cx="18" cy="82" r="10" fill="#0F172A"/>
+    <circle cx="78" cy="82" r="10" fill="#0F172A"/>
+    <path d="M38 36h7v9h6v-9h7v24h-7v-9h-6v9h-7V36Z" fill="#0F172A"/>
+  </g>
+  <g aria-hidden="true" fill="#0F172A">
+    <rect x="106" y="28" width="8" height="40" rx="1"/>
+    <rect x="138" y="28" width="8" height="40" rx="1"/>
+    <rect x="106" y="44" width="40" height="8" rx="1"/>
 
+    <rect x="162" y="28" width="42" height="8" rx="1"/>
+    <rect x="162" y="44" width="32" height="8" rx="1"/>
+    <rect x="162" y="60" width="42" height="8" rx="1"/>
+
+    <rect x="220" y="28" width="8" height="40" rx="1"/>
+    <rect x="220" y="60" width="40" height="8" rx="1"/>
+
+    <path d="M276 68V28h9l16 20 16-20h9v40h-8V42l-14 17h-6l-14-17v26h-8Z"/>
+
+    <rect x="344" y="28" width="40" height="8" rx="1"/>
+    <rect x="344" y="28" width="8" height="24" rx="1"/>
+    <rect x="344" y="44" width="40" height="8" rx="1"/>
+    <rect x="376" y="44" width="8" height="24" rx="1"/>
+    <rect x="344" y="60" width="40" height="8" rx="1"/>
+  </g>
+</svg>

@@ -94,7 +94,7 @@ if [[ -d "${WORK_DIR}" ]]; then
 
   log "Checking generated worktree brand and i18n entries"
   grep -Fq '<title>Helms AI数字员工工作台</title>' "${WORK_DIR}/frontend/index.html" || fail "Worktree index.html missing Helms title"
-  grep -Fq 'href="/helms/favicon.svg"' "${WORK_DIR}/frontend/index.html" || fail "Worktree index.html missing Helms favicon"
+  grep -Fq 'href="/helms/favicon.svg?v=20260622"' "${WORK_DIR}/frontend/index.html" || fail "Worktree index.html missing Helms favicon"
   grep -Fq "helmsBrandConfig.logoPath" "${WORK_DIR}/frontend/src/components/atlas/AtlasFrame.tsx" || fail "Worktree AtlasFrame missing Helms logo entry"
   grep -Fq "helmsI18nOverridesZhCN" "${WORK_DIR}/frontend/src/i18n/index.ts" || fail "Worktree i18n missing Helms override import"
   grep -Fq "helmsZh" "${WORK_DIR}/frontend/src/i18n/index.ts" || fail "Worktree i18n missing Helms zh merge"
